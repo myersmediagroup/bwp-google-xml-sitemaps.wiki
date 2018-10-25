@@ -1,0 +1,3 @@
+This was forked from https://github.com/WPPlugins/bwp-google-xml-sitemaps (obviously) which is actually a mirror of the official svn repo for WordPress.org plugins.  I needed to add a `composer.json` in order to get it to install as a private repo using composer.
+
+The official github repo for the google-xml-sitemaps plugin appears to be https://github.com/OddOneOut/bwp-google-xml-sitemaps, but notice that it out of date ([1.4.0](https://github.com/OddOneOut/bwp-google-xml-sitemaps/blob/master/bwp-simple-gxs.php) while [1.4.1](http://betterwp.net/wordpress-plugins/google-xml-sitemaps/)  is available).  I logged an [issue](https://github.com/OddOneOut/bwp-google-xml-sitemaps/issues/51) about it.
